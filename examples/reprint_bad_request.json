@@ -1,0 +1,27 @@
+{
+  "batch_id": "BATCH-BAD-BORROW",
+  "idempotency_key": "batch-bad-1",
+  "requests": [
+    {
+      "id": "REQ-STEAL-KEPT",
+      "note": "伪方案检验：新页实例只允许使用保留旧页 OLD-KEEP 仍上机的 T-A/T-B；服务器必须排除在机字块并返回字形/字块稀缺，而不是把 T-A/T-B 移给新页",
+      "impression_id": "OLD-KEEP",
+      "retain_mount": false,
+      "instance": {
+        "name": "违规借用保留实装字块",
+        "plate": {"rows": 3, "cols": 8},
+        "blocks": [{"id": "P", "role": "body", "text": "旧页", "column": 0}],
+        "break_separators": ["，"],
+        "glyphs": [
+          {"id": "G-OLD-A", "char": "旧", "width": 1, "preferred": true},
+          {"id": "G-OLD-B", "char": "页", "width": 1, "preferred": true}
+        ],
+        "type_box": [
+          {"id": "T-A", "glyphs": ["G-OLD-A"]},
+          {"id": "T-B", "glyphs": ["G-OLD-B"]}
+        ],
+        "mounted": []
+      }
+    }
+  ]
+}

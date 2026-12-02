@@ -1,0 +1,16 @@
+{
+  "ok": false,
+  "code": "LINE_WIDTH_EXCEEDS_PLATE",
+  "reason": "文本块 B1 的不可再分片段 “一二三四五六” 即使全部用最窄字形也宽 6 格，超过指定列 0 到印版右界的可用宽度 4 格。",
+  "details": {
+    "width_problems": [
+      {
+        "block": "B1",
+        "segment": "一二三四五六",
+        "min_width": 6,
+        "capacity": 4,
+        "column": 0
+      }
+    ]
+  }
+}

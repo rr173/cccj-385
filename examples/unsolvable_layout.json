@@ -1,0 +1,26 @@
+{
+  "name": "无解样例·版面宽度不足（无折行机会且整行超宽）",
+  "plate": {"rows": 2, "cols": 4, "locked": [], "blocked_cells": []},
+  "blocks": [
+    {"id": "B1", "role": "body", "text": "一二三四五六", "column": 0}
+  ],
+  "break_separators": ["，"],
+  "glyphs": [
+    {"id": "G-1", "char": "一", "width": 1, "preferred": true},
+    {"id": "G-2", "char": "二", "width": 1, "preferred": true},
+    {"id": "G-3", "char": "三", "width": 1, "preferred": true},
+    {"id": "G-4", "char": "四", "width": 1, "preferred": true},
+    {"id": "G-5", "char": "五", "width": 1, "preferred": true},
+    {"id": "G-6", "char": "六", "width": 1, "preferred": true}
+  ],
+  "type_box": [
+    {"id": "T01", "glyphs": ["G-1"]},
+    {"id": "T02", "glyphs": ["G-2"]},
+    {"id": "T03", "glyphs": ["G-3"]},
+    {"id": "T04", "glyphs": ["G-4"]},
+    {"id": "T05", "glyphs": ["G-5"]},
+    {"id": "T06", "glyphs": ["G-6"]}
+  ],
+  "mounted": [],
+  "options": {"exhaustive": true}
+}

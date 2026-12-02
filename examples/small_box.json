@@ -1,0 +1,62 @@
+{
+  "name": "小字盒·山居明月（可复跑穷举）",
+  "description": "16 个字位、18 块字块（T099 已上机排除）、5×10 印版。预期最优：1 页；非首选字形 1 个（照→炤异体，因为首选 G-ZHAO 仅由已上机的 T099 承载）；唯一可行折行边界 {3,7,10}；行断点签名 [2,5,9,12,16]；字块编号序列 T001..T016。复跑：python3 -m typeworkshop exhaust examples/small_box.json",
+  "plate": {
+    "rows": 5,
+    "cols": 10,
+    "locked": [
+      {"id": "SEAL-01", "kind": "seal", "cells": [[0, 8], [0, 9]]},
+      {"id": "CAT-剧目", "kind": "catalog", "rect": {"row": 3, "col": 7, "rows": 2, "cols": 3}}
+    ],
+    "blocked_cells": [[1, 6], [2, 6]]
+  },
+  "blocks": [
+    {"id": "B-TITLE", "role": "title", "text": "山居", "column": 6},
+    {"id": "B-BODY", "role": "body", "text": "明月，松间照；清泉，石上流。", "column": 0}
+  ],
+  "break_separators": ["，", "；", "。"],
+  "glyphs": [
+    {"id": "G-SHAN", "char": "山", "width": 1, "preferred": true, "label": "山·正字"},
+    {"id": "G-SHAN-W", "char": "山", "width": 2, "preferred": false, "label": "山·宽格异体"},
+    {"id": "G-JU", "char": "居", "width": 1, "preferred": true, "label": "居"},
+    {"id": "G-MING", "char": "明", "width": 1, "preferred": true, "label": "明·正字"},
+    {"id": "G-MING-V", "char": "明", "width": 1, "preferred": false, "label": "朙·同义异体"},
+    {"id": "G-YUE", "char": "月", "width": 1, "preferred": true, "label": "月"},
+    {"id": "G-COMMA", "char": "，", "width": 1, "preferred": true, "label": "逗点"},
+    {"id": "G-SONG", "char": "松", "width": 1, "preferred": true, "label": "松"},
+    {"id": "G-JIAN", "char": "间", "width": 1, "preferred": true, "label": "间"},
+    {"id": "G-ZHAO", "char": "照", "width": 1, "preferred": true, "label": "照·正字（仅 T099 可载）"},
+    {"id": "G-ZHAO-V", "char": "照", "width": 1, "preferred": false, "label": "炤·同义异体"},
+    {"id": "G-SEMICOLON", "char": "；", "width": 1, "preferred": true, "label": "分点"},
+    {"id": "G-QING", "char": "清", "width": 1, "preferred": true, "label": "清·正字"},
+    {"id": "G-QING-V", "char": "清", "width": 1, "preferred": false, "label": "凊·同义异体"},
+    {"id": "G-QUAN", "char": "泉", "width": 1, "preferred": true, "label": "泉"},
+    {"id": "G-SHI", "char": "石", "width": 1, "preferred": true, "label": "石"},
+    {"id": "G-SHANG", "char": "上", "width": 1, "preferred": true, "label": "上"},
+    {"id": "G-LIU", "char": "流", "width": 1, "preferred": true, "label": "流·正字"},
+    {"id": "G-LIU-W", "char": "流", "width": 2, "preferred": false, "label": "流·宽格异体"},
+    {"id": "G-PERIOD", "char": "。", "width": 1, "preferred": true, "label": "句点"}
+  ],
+  "type_box": [
+    {"id": "T001", "glyphs": ["G-SHAN"]},
+    {"id": "T002", "glyphs": ["G-JU"]},
+    {"id": "T003", "glyphs": ["G-MING"]},
+    {"id": "T004", "glyphs": ["G-YUE"]},
+    {"id": "T005", "glyphs": ["G-COMMA"]},
+    {"id": "T006", "glyphs": ["G-SONG"]},
+    {"id": "T007", "glyphs": ["G-JIAN"]},
+    {"id": "T008", "glyphs": ["G-ZHAO-V"]},
+    {"id": "T009", "glyphs": ["G-SEMICOLON"]},
+    {"id": "T010", "glyphs": ["G-QING"]},
+    {"id": "T011", "glyphs": ["G-QUAN"]},
+    {"id": "T012", "glyphs": ["G-COMMA"]},
+    {"id": "T013", "glyphs": ["G-SHI"]},
+    {"id": "T014", "glyphs": ["G-SHANG"]},
+    {"id": "T015", "glyphs": ["G-LIU"]},
+    {"id": "T016", "glyphs": ["G-PERIOD"]},
+    {"id": "T017", "glyphs": ["G-SHAN-W", "G-MING-V", "G-QING-V", "G-ZHAO-V", "G-LIU-W"]},
+    {"id": "T099", "glyphs": ["G-ZHAO", "G-SHAN"]}
+  ],
+  "mounted": ["T099"],
+  "options": {"exhaustive": true, "time_limit_ms": 60000, "max_nodes": 20000000}
+}

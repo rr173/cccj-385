@@ -1,0 +1,26 @@
+{
+  "ok": false,
+  "code": "GLYPH_BLOCK_SCARCITY",
+  "reason": "2 个字位没有任何在盒字块允许承载其同义字形（字形稀缺/字块不匹配），例如 [{'position': 0, 'block': 'B1', 'char': '甲', 'candidate_glyphs': ['G-JIA']}, {'position': 1, 'block': 'B1', 'char': '乙', 'candidate_glyphs': ['G-YI']}]。",
+  "details": {
+    "unsupported_positions": [
+      {
+        "position": 0,
+        "block": "B1",
+        "char": "甲",
+        "candidate_glyphs": [
+          "G-JIA"
+        ]
+      },
+      {
+        "position": 1,
+        "block": "B1",
+        "char": "乙",
+        "candidate_glyphs": [
+          "G-YI"
+        ]
+      }
+    ],
+    "count": 2
+  }
+}

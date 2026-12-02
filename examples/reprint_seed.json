@@ -1,0 +1,39 @@
+{
+  "catalog": ["T-A", "T-B", "T-C", "T-D", "T-E", "T-F", "T-G", "T-H"],
+  "mounted": [
+    {
+      "impression_id": "OLD-KEEP",
+      "install_id": "INS-OLD-KEEP",
+      "job_id": "JOB-OLD-KEEP",
+      "page": 1,
+      "blocks": ["T-A", "T-B"],
+      "layout": {
+        "page": 1,
+        "rows": 4,
+        "cols": 8,
+        "render": ["旧页甲旧页乙··", "········", "········", "········"],
+        "placements": [
+          {"block_id": "OLD", "line_index": 0, "row": 0, "start_column": 0,
+           "text": "旧页", "glyphs": [
+             {"position": 0, "char": "旧", "glyph_id": "G-OLD-A", "width": 1,
+              "preferred": true, "type_block_id": "T-A", "row": 0, "column": 0,
+              "cells": [{"row": 0, "column": 0}]},
+             {"position": 1, "char": "页", "glyph_id": "G-OLD-B", "width": 1,
+              "preferred": true, "type_block_id": "T-B", "row": 0, "column": 1,
+              "cells": [{"row": 0, "column": 1}]}
+           ]}
+        ]
+      }
+    }
+  ],
+  "removed": [
+    {
+      "impression_id": "OLD-RET",
+      "install_id": "INS-OLD-RET",
+      "job_id": "JOB-OLD-RET",
+      "page": 1,
+      "blocks": ["T-C", "T-D"],
+      "removal_receipt": {"reason": "旧版补印排批前已模拟卸版，回执 RCP 种子"}
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "无解样例·字形稀缺（在盒字块均不承载所需字形）",
+  "plate": {"rows": 3, "cols": 6, "locked": [], "blocked_cells": []},
+  "blocks": [
+    {"id": "B1", "role": "body", "text": "甲乙", "column": 0}
+  ],
+  "break_separators": ["，", "。"],
+  "glyphs": [
+    {"id": "G-JIA", "char": "甲", "width": 1, "preferred": true},
+    {"id": "G-YI", "char": "乙", "width": 1, "preferred": true}
+  ],
+  "type_box": [
+    {"id": "T001", "glyphs": ["G-UNKNOWN-1"]},
+    {"id": "T002", "glyphs": ["G-UNKNOWN-2"]}
+  ],
+  "mounted": [],
+  "options": {"exhaustive": true}
+}

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shuyuan-typeworkshop"
+version = "1.0.0"
+description = "书院数字工房：模拟木活字整版排印的精确求解、实装/卸版回执与补印批次 HTTP 服务（纯标准库）"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+typeworkshop = "typeworkshop.__main__:main"
+
+[tool.setuptools]
+packages = ["typeworkshop"]

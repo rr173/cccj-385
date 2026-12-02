@@ -1,0 +1,8 @@
+2026-12-02 09:15:19,554 INFO typeworkshop.http: 书院数字工房 HTTP 服务监听 http://0.0.0.0:8000  (db=/workspace/state/workshop.db)
+2026-12-02 09:15:21,512 INFO typeworkshop.http: 127.0.0.1 - "GET /health HTTP/1.1" 200 -
+2026-12-02 09:15:21,514 INFO typeworkshop.http: 127.0.0.1 - "POST /admin/reset HTTP/1.1" 200 -
+2026-12-02 09:15:21,521 INFO typeworkshop.http: 127.0.0.1 - "POST /admin/seed HTTP/1.1" 200 -
+2026-12-02 09:15:21,524 INFO typeworkshop.http: 127.0.0.1 - "POST /%E5%AE%9E%E8%A3%85 HTTP/1.1" 400 -
+2026-12-02 09:15:21,526 INFO typeworkshop.http: 127.0.0.1 - "GET /impressions HTTP/1.1" 200 -
+2026-12-02 09:15:21,528 INFO typeworkshop.http: 127.0.0.1 - "GET /blocks HTTP/1.1" 200 -
+2026-12-02 09:15:32,624 INFO typeworkshop.http: 127.0.0.1 - "GET /health HTTP/1.1" 200 -

@@ -1,0 +1,71 @@
+{
+  "batch_id": "BATCH-DEMO-1",
+  "idempotency_key": "batch-demo-1",
+  "requests": [
+    {
+      "id": "REQ-KEEP-URGENT",
+      "impression_id": "OLD-KEEP",
+      "retain_mount": true,
+      "urgent": true,
+      "note": "急需再印的旧页保留原实装：按服务器实装记录直接开印，不得移走 T-A/T-B"
+    },
+    {
+      "id": "REQ-NEW-JIAYI",
+      "note": "新排补印页，可使用已卸旧页 OLD-RET 归还的 T-C/T-D 及公用盒 T-E",
+      "instance": {
+        "name": "补印新页·甲乙丙",
+        "plate": {"rows": 3, "cols": 8},
+        "blocks": [{"id": "P1", "role": "body", "text": "甲乙丙", "column": 0}],
+        "break_separators": ["，", "。"],
+        "glyphs": [
+          {"id": "G-JIA", "char": "甲", "width": 1, "preferred": true},
+          {"id": "G-YI", "char": "乙", "width": 1, "preferred": true},
+          {"id": "G-BING", "char": "丙", "width": 1, "preferred": true},
+          {"id": "G-DING", "char": "丁", "width": 1, "preferred": true},
+          {"id": "G-WU", "char": "戊", "width": 1, "preferred": true},
+          {"id": "G-OLD-A", "char": "旧", "width": 1, "preferred": true},
+          {"id": "G-OLD-B", "char": "页", "width": 1, "preferred": true}
+        ],
+        "type_box": [
+          {"id": "T-A", "glyphs": ["G-OLD-A"]},
+          {"id": "T-B", "glyphs": ["G-OLD-B"]},
+          {"id": "T-C", "glyphs": ["G-JIA"]},
+          {"id": "T-D", "glyphs": ["G-YI"]},
+          {"id": "T-E", "glyphs": ["G-BING"]},
+          {"id": "T-F", "glyphs": ["G-DING"]},
+          {"id": "T-G", "glyphs": ["G-WU"]},
+          {"id": "T-H", "glyphs": ["G-JIA", "G-YI", "G-BING", "G-DING", "G-WU"]}
+        ],
+        "mounted": []
+      }
+    },
+    {
+      "id": "REQ-NEW-DINGWU",
+      "note": "第二批新页，使用 T-F/T-G，与上一步批内预留互不重复",
+      "instance": {
+        "name": "补印新页·丁戊",
+        "plate": {"rows": 3, "cols": 8},
+        "blocks": [{"id": "P2", "role": "body", "text": "丁戊", "column": 0}],
+        "break_separators": ["，", "。"],
+        "glyphs": [
+          {"id": "G-DING", "char": "丁", "width": 1, "preferred": true},
+          {"id": "G-WU", "char": "戊", "width": 1, "preferred": true},
+          {"id": "G-JIA", "char": "甲", "width": 1, "preferred": true},
+          {"id": "G-YI", "char": "乙", "width": 1, "preferred": true},
+          {"id": "G-BING", "char": "丙", "width": 1, "preferred": true}
+        ],
+        "type_box": [
+          {"id": "T-A", "glyphs": ["G-OLD-A"]},
+          {"id": "T-B", "glyphs": ["G-OLD-B"]},
+          {"id": "T-C", "glyphs": ["G-JIA"]},
+          {"id": "T-D", "glyphs": ["G-YI"]},
+          {"id": "T-E", "glyphs": ["G-BING"]},
+          {"id": "T-F", "glyphs": ["G-DING"]},
+          {"id": "T-G", "glyphs": ["G-WU"]},
+          {"id": "T-H", "glyphs": ["G-JIA", "G-YI", "G-BING", "G-DING", "G-WU"]}
+        ],
+        "mounted": []
+      }
+    }
+  ]
+}

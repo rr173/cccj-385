@@ -1,0 +1,2 @@
+written -> state/unsolvable_layout.json
+无解 [LINE_WIDTH_EXCEEDS_PLATE]: 文本块 B1 的不可再分片段 “一二三四五六” 即使全部用最窄字形也宽 6 格，超过指定列 0 到印版右界的可用宽度 4 格。
